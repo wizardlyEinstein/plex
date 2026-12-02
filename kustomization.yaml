@@ -1,6 +1,6 @@
 images:
 - name: plexinc/pms-docker
-  newTag: 1.43.6.11085-d1e52e169 
+  newTag: 1.43.6.11212-fa660d0cd 
 
 namespace: plex 
 
