@@ -6,6 +6,3 @@ namespace: plex
 
 resources:
 - plex.yaml 
-
-generators:
-- secrets.yaml
